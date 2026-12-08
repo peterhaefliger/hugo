@@ -1,9 +1,18 @@
 ---
-title: "Backtracking algorithms: experiment, inspect and adapt"
-date: 2024-02-29
+title: "Introduction to Python Programming: Christmas Edition"
+date: 2026-12-09
 draft: false
-tags: ["programming", "swe"]
+tags: ["programming"]
 ---
+
+I love teaching. It came to me naturally: As I was a good student as a kid, my secondary school classmates would come to me for help if they were struggling with their homework. Later in high school, I had paid tutoring assignments both for maths/geometry and for latin. And later when I was a student at the [Swiss Federal Institute of Technology](https://ethz.ch), I had an assignment as a teaching assistant for a lecture on [Information Processing for Robotics](https://vvzapi.ch/unit/34593) taught by [Nadine Tschichold](Nadine Tschichold).
+
+I love abstraction, and I love linking abstract concepts to concrete everyday examples. 
+
+In the last three years, I have been doing knowledge transfer as a speaker at devops meetups and devopsdays (see earlier posts [here ](blog/wholesome-talk/) and [here](blog/linguistic-silos/)).
+
+And now my latest experience is that of a trainer for [PyGirls](https://www.pygirls.io/), ...
+
 
 In this article I tell the story of a beautiful **picture** which represents an interesting mathematical **problem** whose algorithmic **solution** has some **analogy** to the agile way of solving problems and making progress.
 
