@@ -5,7 +5,7 @@ draft: false
 tags: ["programming"]
 ---
 
-I love teaching. It came to me naturally: As I was a good student as a kid, my secondary school classmates would come to me for help if they were struggling with their homework. Later in high school, I had paid tutoring assignments both for maths/geometry and for latin. And later when I was a student at the [Swiss Federal Institute of Technology](https://ethz.ch), I had an assignment as a teaching assistant for a lecture on [Information Processing for Robotics](https://vvzapi.ch/unit/34593) taught by [Nadine Tschichold](Nadine Tschichold).
+I love teaching. It came to me naturally: As I was a good student as a kid, my secondary school classmates would come to me for help if they were struggling with their homework. Later in high school, I had paid tutoring assignments both for maths/geometry and for latin. And later when I was a student at the [Swiss Federal Institute of Technology](https://ethz.ch), I had an assignment as a teaching assistant for a lecture on [Information Processing for Robotics](https://vvzapi.ch/unit/34593) taught by [Nadine Tschichold](https://www.linkedin.com/in/nadine-tschichold-65044611/).
 
 I love abstraction, and I love linking abstract concepts to concrete everyday examples. 
 
