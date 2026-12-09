@@ -17,7 +17,14 @@ PyGirls offers free programming courses for girls aged 13-19, organized in terms
 
 The course material is well-designed in a series of [Jupyter](https://jupyter.org/) notebooks, like an interactive textbook with explanations and illustrations and code cells where the students can directly type in and run their code. It offers lots of practical examples and exercises. The material is suitable for self-study and encourages exploration, discovery and learning by trial and error. No teacher is needed; trainers are not supposed to teach but to support and motivate. 
 
-The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I have decided to spend some minutes of our last session on a recap of the material covered in this first (yellow) level and a quick outlook of what new concepts will be introduced at the beginning of the second (orange) level. As we are already in the middle of December, I choose examples related to the festive season.
+The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I have decided to spend some minutes of our last session on a recap of the material covered in this first (yellow) level and a quick outlook of what new concepts will be introduced at the beginning of the second (orange) level. As we are already in the middle of December, I chose examples related to the festive season.
+
+And for everybody who 
+
+- either needs some motivation to finally learn some programming themself (or who wants to motivate their kids to do so)
+- or is an experienced programmer and can't even remember the joy and pride we felt when we were just starting out
+
+, I have decided to also share my examples here.
 
 ## Output
 
@@ -69,12 +76,81 @@ Merry Christmas, Peter!
 The output will be different if different input is provided:
 
 ```bash
-Please enter your name: Angela
-Merry Christmas, Angela!
+Please enter your name: Maria
+Merry Christmas, Maria!
 ```
 
+This program is thus even more variable than the previous one: It can be run by different users and will produce different results without any change to the program text at all.
 
+## Functions
 
+We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to extract parts of our code which we need repeatedly from our main program and then call them from the main program whenever we want to invoke this particular functionality, for example the combination of a greeting and a name with a comma and an exclamation mark:
+
+```py
+def combine(greeting, name):
+    return greeting + ", " + name + "!"
+
+name = input("Please enter your name:")
+print(combine("Merry Christmas", name))
+print(combine("Happy New Year", name))
+```
+
+Which will produce the following output:
+
+```bash
+Please enter your name: Peter
+Merry Christmas, Peter!
+Happy New Year, Peter!
+```
+
+The program prints two personalized greetings, but we only had to write the code which combines my name with a greeting once.
+
+## Conditional Execution
+
+So far all our programs had been run (or *executed*) linearly, one line after the other. But then we discovered a first *control structure* for conditional execution: if - elif - else. This allows us to write programs which do different things depending on certain conditions, for example on the input given by the user:
+
+```py
+def combine(greeting, name):
+    return greeting + ", " + name + "!"
+
+name = input("Please enter your name:")
+
+if name == "Maria":
+    text = combine("Feliz Navidad", name)
+elif name == "Peter":
+    text = combine("Frohe Weihnacht", name)
+else:
+    text = combine("Merry Christmas", name)
+
+print(text)
+```
+
+When I run this program, it will greet me in German:
+
+```bash
+Please enter your name: Peter
+Frohe Weihnacht, Peter!
+```
+
+When my colleague Maria runs it, she will be greeted in Spanish:
+
+```bash
+Please enter your name: Maria
+Feliz Navidad, Maria!
+```
+
+Everybody else will be greeted in English:
+
+```bash
+Please enter your name: John
+Merry Christmas, John!
+```
+
+Some students might find a visualization of the program flow helpful:
+
+![conditional execution diagram](/images/blog/python-intro-xmas/conditional_execution.jpg)
+
+That's it for the first (yellow) level, and I already find it quite impressive! We have come from absolutely zero to writing real programs in just 8 weeks!
 
 
 In this article I tell the story of a beautiful **picture** which represents an interesting mathematical **problem** whose algorithmic **solution** has some **analogy** to the agile way of solving problems and making progress.
