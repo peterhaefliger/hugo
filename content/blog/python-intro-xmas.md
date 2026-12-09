@@ -13,11 +13,13 @@ In the last three years, I have been doing knowledge transfer as a speaker at de
 
 And now in the last two months I have served a first term as a trainer for [PyGirls](https://www.pygirls.io/), a volunteering engagement sponsored by my employer Avaloq.
 
-PyGirls offers free programming courses for girls aged 13-19, organized in terms of 8 weeks with 1 hour training per week, structured in different levels from beginner to advanced. In my first term, I was assigned to a group of absolute beginners.
+PyGirls offers free programming courses for girls aged 13-19, organized in terms of 8 weeks with 1 hour training per week, structured in different levels from beginner to advanced (yellow, organge, red, green and blue, like the belts in some martial arts). In my first term, I was assigned to a group of absolute beginners (yellow level).
 
 The course material is well-designed in a series of [Jupyter](https://jupyter.org/) notebooks, like an interactive textbook with explanations and illustrations and code cells where the students can directly type in and execute their code. It offers lots of practical examples and exercises. The material is suitable for self-study and encourages exploration, discovery and learning by trial and error. No teacher is needed; trainers are not supposed to teach but to support and motivate. 
 
-The pace is rather leisurely
+The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I decided to spend some minutes of our last session on a recap of the material covered in this first (yellow) level and a quick outlook of what new concepts will be introduced at the beginning of the second (orange) level.
+
+
 
 
 In this article I tell the story of a beautiful **picture** which represents an interesting mathematical **problem** whose algorithmic **solution** has some **analogy** to the agile way of solving problems and making progress.
