@@ -222,7 +222,7 @@ Again, a flow chart might make it easier to understand what is going on when the
 
 ![while loop](/images/blog/python-intro-xmas/while_loop.jpg)
 
-And running the program will produce the expected output:
+And running the program will produce the expected output
 
 ```bash
 10 elves in the bed
