@@ -154,13 +154,35 @@ That's it for the first (yellow) level, and I already find it quite impressive! 
 
 ## Lists and Loops
 
-At the beginning of the next (orange) level, lists will be introduced and the first of a group of control structures which come in handy when dealing with lists: loops.
+At the beginning of the next (orange) level, the first member of a very powerful family of *control structure* will be introduced: loops, or more concretely, the `while loop`.
 
 To illustrate loops, let's think of a childrens' counting song like [Ten Elves in the Bed](https://www.youtube.com/watch?v=0_d-c75_RVA). The text is naturally very repetitive:
 
+> 10 elves in the bed
+> And the little one said,
+> "Roll over! Roll over!"
+> So they all rolled over
+> And one fell out ...
+> 
+> 9 elves in the bed
+> And the little one said,
+> "Roll over! Roll over!"
+> So they all rolled over
+> And one fell out ...
+> 
+> ...
+> 
+> 2 elves in the bed
+> And the little one said,
+> "Roll over! Roll over!"
+> So they all rolled over
+> And one fell out ...
+> 
+> 1 elf in the bed
+> And he said,
+> "There's Santa!"
 
-
-
+The first 9 of the 10 verses are almost the same; they only differ in the number of elves involved. A computer program should allow us to write the bulk of the verse only once, the only *variable* part being the number
 
 In this article I tell the story of a beautiful **picture** which represents an interesting mathematical **problem** whose algorithmic **solution** has some **analogy** to the agile way of solving problems and making progress.
 
