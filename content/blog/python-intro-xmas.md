@@ -148,7 +148,7 @@ Merry Christmas, John!
 
 Some students might find a visualization of the program flow helpful (diagram created with [Mermaid Live Editor](https://mermaid.js.org/)):
 
-![conditional execution diagram](/images/blog/python-intro-xmas/conditional_execution.jpg)
+![conditional execution diagram](/images/blog/python-intro-xmas/conditional_execution.png)
 
 This type of diagram is called a *flow chart* because it shows the flow through the program which is no longer linear. Consecutive lines in the program text may not be executed consecutively any longer.
 
@@ -220,7 +220,7 @@ print("\"There's Santa!\"")
 
 Again, a flow chart might make it easier to understand what is going on when the program is executed (again ceated with [Mermaid Live Editor](https://mermaid.js.org/)):
 
-![while loop](/images/blog/python-intro-xmas/while_loop.jpg)
+![while loop diagram](/images/blog/python-intro-xmas/while_loop.png)
 
 And running the program will produce the expected output:
 
