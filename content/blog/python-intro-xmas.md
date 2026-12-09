@@ -152,7 +152,7 @@ Some students might find a visualization of the program flow helpful (diagram cr
 
 That's it for the first (yellow) level, and I already find it quite impressive! We have come from absolutely zero to writing real programs in just 8 weeks!
 
-## Lists and Loops
+## Loops
 
 At the beginning of the next (orange) level, the first member of a very powerful family of *control structure* will be introduced: loops, or more concretely, the `while loop`.
 
