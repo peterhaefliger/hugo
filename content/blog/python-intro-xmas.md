@@ -109,7 +109,7 @@ The program prints two personalized greetings, but we only had to write the code
 
 ## Conditional Execution
 
-So far all our programs had been run (or *executed*) linearly, one line after the other. But then we discovered a first *control structure* for conditional execution: `if` - `elif` - `else`. This allows us to write programs which do different things depending on certain *conditions*, for example on the input given by the user:
+So far all our programs had been run (or *executed*) sequentially, one line after the other. But then we discovered a first *control structure* for conditional execution: `if` - `elif` - `else`. This allows us to write programs which do different things depending on certain *conditions*, for example on the input given by the user:
 
 ```py
 def combine(greeting, name):
