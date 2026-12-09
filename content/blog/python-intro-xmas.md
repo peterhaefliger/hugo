@@ -11,13 +11,13 @@ I love abstraction, and I love linking abstract concepts to concrete everyday ex
 
 In the last three years, I have been doing knowledge transfer as a speaker at devops meetups and devopsdays (see earlier posts [here ](blog/wholesome-talk/) and [here](blog/linguistic-silos/)).
 
-And now in the last two months I have served a first term as a trainer for [PyGirls](https://www.pygirls.io/), a volunteering engagement sponsored by my employer Avaloq.
+And now in the last two months, I have served a first term as a trainer for [PyGirls](https://www.pygirls.io/), a volunteering engagement sponsored by my employer Avaloq.
 
 PyGirls offers free programming courses for girls aged 13-19, organized in terms of 8 weeks with 1 hour training per week, structured in different levels from beginner to advanced (yellow, organge, red, green and blue, like the belts in some martial arts). In my first term, I was assigned to a group of absolute beginners (yellow level).
 
-The course material is well-designed in a series of [Jupyter](https://jupyter.org/) notebooks, like an interactive textbook with explanations and illustrations and code cells where the students can directly type in and run their code. It offers lots of practical examples and exercises. The material is suitable for self-study and encourages exploration, discovery and learning by trial and error. No teacher is needed; trainers are not supposed to teach but to support and motivate. 
+The course material is well-designed in a series of [Jupyter](https://jupyter.org/) notebooks, like an interactive textbook with explanations and illustrations and embedded code cells where the students can directly type in and run their code. It offers lots of practical examples and exercises. The material is suitable for self-study and encourages exploration, discovery and learning by trial and error. No teacher is needed; trainers are not supposed to teach but to support and motivate. 
 
-The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I have decided to spend some minutes of our last session on a recap of the material covered in this first (yellow) level and a quick outlook of what new concepts will be introduced at the beginning of the second (orange) level. As we are already in the middle of December, I chose examples related to the festive season.
+The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I have decided to spend some minutes of our last session to recap some of the material covered in this first (yellow) level and to provide a quick outlook on a new concept which will be introduced at the beginning of the second (orange) level. As we are already in the middle of December, I have chosen examples related to the festive season.
 
 And for everybody who 
 
@@ -84,12 +84,14 @@ This program is thus even more variable than the previous one: It can be run by 
 
 ## Functions
 
-We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to extract parts of our code which we need repeatedly from our main program and then call them from the main program whenever we want to invoke this particular functionality, for example the combination of a greeting and a name with a comma and an exclamation mark:
+We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to extract parts of our code which we need repeatedly and then call them from the main program whenever we want to invoke this particular functionality, for example the combination of a greeting and a name with a comma and an exclamation mark:
 
 ```py
+# a function
 def combine(greeting, name):
     return greeting + ", " + name + "!"
 
+# main program
 name = input("Please enter your name:")
 print(combine("Merry Christmas", name))
 print(combine("Happy New Year", name))
@@ -107,7 +109,7 @@ The program prints two personalized greetings, but we only had to write the code
 
 ## Conditional Execution
 
-So far all our programs had been run (or *executed*) linearly, one line after the other. But then we discovered a first *control structure* for conditional execution: if - elif - else. This allows us to write programs which do different things depending on certain conditions, for example on the input given by the user:
+So far all our programs had been run (or *executed*) linearly, one line after the other. But then we discovered a first *control structure* for conditional execution: `if` - `elif` - `else`. This allows us to write programs which do different things depending on certain *conditions*, for example on the input given by the user:
 
 ```py
 def combine(greeting, name):
@@ -158,7 +160,7 @@ That's it for the first (yellow) level, and I already find it quite impressive! 
 
 At the beginning of the next (orange) level, another *control structure* will be introduced: the loop (more concretely, the `while loop`).
 
-To illustrate loops, let's think of a childrens' counting song like [Ten Elves in the Bed](https://www.youtube.com/watch?v=0_d-c75_RVA). The text is naturally very repetitive:
+To illustrate loops, let's think of a children's counting song like [Ten Elves in the Bed](https://www.youtube.com/watch?v=0_d-c75_RVA). The text is naturally very repetitive:
 
 > 10 elves in the bed   
 > And the little one said,   
@@ -189,14 +191,11 @@ The first 9 of the 10 verses are almost the same; they only differ in the number
 A loop allows us to count down from 10 to 2, on each count printing basically the same verse, the only *variable* part being the number:
 
 ```py
-# Outlook to level 2 (orange): Loops
-# https://www.youtube.com/watch?v=0_d-c75_RVA
-
 # n is the number of elves. Initially, it is 10.
 n = 10
 
 # while n is larger than one (that is, while
-# there is still more than one elve in the bed),
+# there is still more than one elf in the bed),
 # we'll print the standard verse for n elves
 
 while n > 1:
@@ -213,6 +212,7 @@ while n > 1:
     # is one less than before.
     n = n - 1
 
+# print the shorter verse for the last elf
 print(str(n) + " elf in the bed")
 print("And he said,")
 print("\"There's Santa!\"")
