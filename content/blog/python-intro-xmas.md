@@ -1,5 +1,5 @@
 ---
-title: "Introduction to Python Programming: Christmas Edition"
+title: "Introduction to Python Programming - Christmas Edition"
 date: 2026-12-09
 draft: false
 tags: ["programming"]
