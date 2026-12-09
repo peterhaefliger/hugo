@@ -22,9 +22,9 @@ The pace is rather leisurely, but looking back, it is amazing what we have learn
 And for everybody who 
 
 - either needs some motivation to finally learn some programming themself (or who wants to motivate their kids to do so)
-- or is an experienced programmer and can't even remember the joy and pride we felt when we were just starting out
+- or is an experienced programmer and can't even remember the joy and pride we felt when we were just starting out,
 
-, I have decided to also share my examples here.
+I have decided to also share my examples here.
 
 ## Output
 
