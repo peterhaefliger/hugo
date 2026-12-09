@@ -160,29 +160,29 @@ At the beginning of the next (orange) level, another *control structure* will be
 
 To illustrate loops, let's think of a childrens' counting song like [Ten Elves in the Bed](https://www.youtube.com/watch?v=0_d-c75_RVA). The text is naturally very repetitive:
 
-> 10 elves in the bed
-> And the little one said,
-> "Roll over! Roll over!"
-> So they all rolled over
-> And one fell out ...
+> 10 elves in the bed\n
+> And the little one said,\n
+> "Roll over! Roll over!"\n
+> So they all rolled over\n
+> And one fell out ...\n
 > 
-> 9 elves in the bed
-> And the little one said,
-> "Roll over! Roll over!"
-> So they all rolled over
-> And one fell out ...
+> 9 elves in the bed\n
+> And the little one said,\n
+> "Roll over! Roll over!"\n
+> So they all rolled over\n
+> And one fell out ...\n
 > 
 > ...
 > 
-> 2 elves in the bed
-> And the little one said,
-> "Roll over! Roll over!"
-> So they all rolled over
-> And one fell out ...
+> 2 elves in the bed\n
+> And the little one said,\n
+> "Roll over! Roll over!"\n
+> So they all rolled over\n
+> And one fell out ...\n
 > 
-> 1 elf in the bed
-> And he said,
-> "There's Santa!"
+> 1 elf in the bed\n
+> And he said,\n
+> "There's Santa!"\n
 
 The first 9 of the 10 verses are almost the same; they only differ in the number of elves involved.
 
