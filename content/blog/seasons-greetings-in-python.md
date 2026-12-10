@@ -218,7 +218,7 @@ print("And he said,")
 print("\"There's Santa!\"")
 ```
 
-Again, a flow chart might make it easier to understand what is going on when the program is executed (again ceated with [Mermaid Live Editor](https://mermaid.js.org/)):
+Again, a flow chart might make it easier to understand what is going on when the program is executed (again created with [Mermaid Live Editor](https://mermaid.js.org/)):
 
 ![while loop diagram](/images/blog/python-intro-xmas/while_loop.png)
 
