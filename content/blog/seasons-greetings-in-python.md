@@ -9,7 +9,7 @@ I love teaching. It came to me naturally: As I was a good student as a kid, my s
 
 I love abstraction, and I love linking abstract concepts to concrete everyday examples. 
 
-In the last three years, I have been doing knowledge transfer as a speaker at devops meetups and devopsdays (see earlier posts [here ](blog/wholesome-talk/) and [here](blog/linguistic-silos/)).
+In the last three years, I have been doing knowledge transfer as a speaker at devops meetups and devopsdays (see earlier posts [here](blog/wholesome-talk/) and [here](blog/linguistic-silos/)).
 
 And now in the last two months, I have served a first term as a trainer for [PyGirls](https://www.pygirls.io/), a volunteering engagement sponsored by my employer Avaloq.
 
