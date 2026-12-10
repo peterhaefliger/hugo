@@ -84,7 +84,7 @@ This program is thus even more variable than the previous one: It can be run by 
 
 ## Functions
 
-We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to give a name to a part of our code which we need repeatedly and then call it from the main program whenever we need it, for example the function `combine()` below which glues togehter a greeting and a name with a comma and adds an exclamation mark:
+We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to give a name to a part of our code which we need repeatedly and then call it from the main program whenever we need it, for example the function `combine()` below which glues together a greeting and a name with a comma and adds an exclamation mark:
 
 ```py
 # a function
