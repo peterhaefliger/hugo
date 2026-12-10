@@ -1,6 +1,6 @@
 ---
-title: "Introduction to Programming in Python - Christmas Edition"
-date: 2026-12-09
+title: "Season's Greetings - in Python"
+date: 2026-12-10
 draft: false
 tags: ["programming"]
 ---
@@ -17,9 +17,9 @@ PyGirls offers free programming courses for girls aged 13-19, organized in terms
 
 The course material is well-designed in a series of [Jupyter](https://jupyter.org/) notebooks, like an interactive textbook with explanations and illustrations and embedded code cells where the students can directly type in and run their code. It offers lots of practical examples and exercises. The material is suitable for self-study and encourages exploration, discovery and learning by trial and error. No teacher is needed; trainers are not supposed to teach but to support and motivate. 
 
-The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I have decided to spend some minutes of our last session to recap some of the material covered in this first (yellow) level and to provide a quick outlook on a new concept which will be introduced at the beginning of the second (orange) level. As we are already in the middle of December, I have chosen examples related to the festive season.
+The pace is rather leisurely, but looking back, it is amazing what we have learnt in just 8 weeks! To celebrate our achievements and to motivate my students to sign up again for the next term, I have decided to spend some minutes of our last session tonight to recap some of the material covered in this first (yellow) level and to provide a quick outlook on a new concept which will be introduced at the beginning of the second (orange) level. As we are already one third into December, I have created examples with Christmas Greetings.
 
-And for everybody who 
+And for everyone who
 
 - either needs some motivation to finally learn some programming themself (or who wants to motivate their kids to do so)
 - or is an experienced programmer and can't even remember the joy and pride we felt when we were just starting out,
@@ -84,7 +84,7 @@ This program is thus even more variable than the previous one: It can be run by 
 
 ## Functions
 
-We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to extract parts of our code which we need repeatedly and then call them from the main program whenever we want to invoke this particular functionality, for example the combination of a greeting and a name with a comma and an exclamation mark:
+We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to give a name to a part of our code which we need repeatedly and then call it from the main program whenever we need it, for example the function `combine()` below which glues togehter a greeting and a name with a comma and adds an exclamation mark:
 
 ```py
 # a function
@@ -188,7 +188,7 @@ To illustrate loops, let's think of a children's counting song like [Ten Elves i
 
 The first 9 of the 10 verses are almost the same; they only differ in the number of elves involved.
 
-A loop allows us to count down from 10 to 2, on each count printing basically the same verse, the only *variable* part being the number:
+A loop allows us to count down from 10 to 2, on each count printing basically the same verse, the only variable part being the number:
 
 ```py
 # n is the number of elves. Initially, it is 10.
