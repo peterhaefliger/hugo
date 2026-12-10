@@ -13,7 +13,7 @@ In the last three years, I have been doing knowledge transfer as a speaker at de
 
 And now in the last two months, I have served a first term as a trainer for [PyGirls](https://www.pygirls.io/), a volunteering engagement sponsored by my employer Avaloq.
 
-PyGirls offers free programming courses for girls aged 13-19, organized in terms of 8 weeks with 1 hour training per week, structured in different levels from beginner to advanced (yellow, organge, red, green and blue, like the belts in some martial arts). In my first term, I was assigned to a group of absolute beginners (yellow level).
+PyGirls offers free programming courses for girls aged 13-19, organized in terms of 8 weeks with 1 hour training per week, structured in different levels from beginner to advanced (yellow, orange, red, green and blue, like the belts in some martial arts). In my first term, I was assigned to a group of absolute beginners (yellow level).
 
 The course material is well-designed in a series of [Jupyter](https://jupyter.org/) notebooks, like an interactive textbook with explanations and illustrations and embedded code cells where the students can directly type in and run their code. It offers lots of practical examples and exercises. The material is suitable for self-study and encourages exploration, discovery and learning by trial and error. No teacher is needed; trainers are not supposed to teach but to support and motivate. 
 
