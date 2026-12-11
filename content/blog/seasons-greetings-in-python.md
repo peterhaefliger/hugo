@@ -186,9 +186,9 @@ To illustrate loops, let's think of a children's counting song like [Ten Elves i
 > And he said,   
 > "There's Santa!"   
 
-The first 9 of the 10 verses are almost the same; they only differ in the number of elves involved.
+The first 9 of the 10 verses are almost the same; they only differ in the number of elves involved. This would be quite cumbersome to type by hand!
 
-A loop allows us to count down from 10 to 2, on each count printing basically the same verse, the only variable part being the number:
+The loop comes to the rescue: It allows us to count down from 10 to 2, on each count printing basically the same verse, the only variable part being the number:
 
 ```py
 # n is the number of elves. Initially, it is 10.
