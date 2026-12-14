@@ -56,7 +56,7 @@ Maybe pushed a bit into this direction by Hansruedi's very mathematical problem 
 
 which is 2.200 x 10{{< super "24" >}}, i.e. 2.2 septillion, which is an enormous number (22 followed by 23 zeroes). 
 
-A web search led me to the [paper from the Mathematical Association of America( MAA)](https://old.maa.org/sites/default/files/pdf/awards/college.math.j.46.4.264.pdf) from which the above picture must have been taken. I learned that the problem is called "rainbow squares" because of the way in which the pairs with equal sum are marked with the same color, or simply "rainbow pairs" for the more general case where the sums are subject to some constraint different from being square numbers (e.g. polynomials or Fibonacci numbers).
+A web search led me to the [paper from the Mathematical Association of America( MAA)](https://old.maa.org/sites/default/files/pdf/awards/college.math.j.46.4.264.pdf) from which the above picture must have been taken (see a local copy [here](files/blog/backtracking-algorithms/college.math.j.46.4.264.pdf) if the MAA link does not work). I learned that the problem is called "rainbow squares" because of the way in which the pairs with equal sum are marked with the same color, or simply "rainbow pairs" for the more general case where the sums are subject to some constraint different from being square numbers (e.g. polynomials or Fibonacci numbers).
 
 I also learned from this paper that the number of solutions for the numbers from 1 to 60 where the sum is constraint to be *any* square, i.e. {4, 9, 16, 25, 36, 49, 64, 81, 100} is 4,366,714! But how many solutions would there be with the narrower constraint set {9, 36, 49, 64, 81}? And how could they be found?
 
