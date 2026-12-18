@@ -73,7 +73,7 @@ Please enter your name: Peter
 Merry Christmas, Peter!
 ```
 
-The output will be different if different input is provided:
+The output will be different when different input is provided:
 
 ```bash
 Please enter your name: Maria
@@ -84,7 +84,7 @@ This program is thus even more variable than the previous one: It can be run by 
 
 ## Functions
 
-We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to give a name to a part of our code which we need repeatedly and then call it from the main program whenever we need it, for example the function `combine()` below which glues together a greeting and a name with a comma and adds an exclamation mark:
+We had been using *predefined* functions like `print()`, `input()` or `str()` since day one, but now we learnt how to define our own functions. Functions allow us to give a name to a part of our code which we need repeatedly and then call it from the main program whenever we need it, for example the function `combine()` below which glues together a greeting and a name with a comma and adds an exclamation mark at the end:
 
 ```py
 # a function
