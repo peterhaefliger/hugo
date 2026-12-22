@@ -13,7 +13,9 @@ Of course, like everyone else, I am tired and need some rest after all the hard 
 
 Maybe for the first time in my life, I feel that I am getting old. I am 52 now. My parents are still alive; they are 82, and I wonder: How many more Christmas celebrations will we have together? On the other hand, my older son has just turned 18, will finish his apprenticeship in summer and has had his first appointment with the Swiss Army. My kid is an adult now. A generational change. But there is still more to it.
 
-AI has hit us full force this  year and I will probably never again do a project like the one I have just finished. I will no longer do my job the way I have done it in the past. "agile" and "scrum" have been "dead" for years 
+AI has hit us full force this  year and I will probably never again do a project like the one I have just finished. I will no longer do my job the way I have done it in the past. "agile" and "scrum" have been "dead" for years[^1]. But now it seems that even the devops movement is coming to an end. The Certificate of Advanced Studies in DevOps Leadership and Agile Methods track at the Lucerne University of Applied Sciences and Arts HSLU has been discontinued for lack of participants. The [DevOpsDays Zurich](https://www.devopsdays.ch/) will make their 10th edition in April the last. It looks like speakers and participants have moved on to AI conferences like the [Agentich Engineering Days](https://www.agenticdays.com/).
+
+And at this quiet moment where everythings seems to come to a halt or to an end, I am reminded of Robert Frost's famous poem 
 
 
 > Whose woods these are I think I know.   
@@ -53,3 +55,5 @@ Today I am a product owner. That's one of the only two roles (or accountabilitie
 A related thought concerns the topic of diversity, for example gender diversity. One way to promote women in tech is to get girls passionate about programming. My Avaloq colleague [Lara](https://www.linkedin.com/in/lkripa/) and her team do a great job introducing swiss schoolgirls to coding with their non-profit organization [GirlsCodeToo](https://girlscodetoo.ch/). A complementary approach is to open software development teams to profiles other than programmers, for example UX designers. This will automatically attract a higher percentage of female applicants. And the professional diversity will be beneficial for everybody: As they work together in a scrum or kanban team, engineers will absorb some design thinking over time while designers will start to think a bit like programmers (abstract, functional, object- and service-oriented). 
 
 Software development is a multidisciplinary endeavor. That's why I still love my job!
+
+[^1]: Should I change the name and address of my blog? If you have any suggestions, please let me know!
