@@ -1,5 +1,5 @@
 ---
-title: "Promises to keep - Happy 2027!"
+title: "Promises to keep in 2027"
 date: 2023-04-04
 draft: false
 tags: ["culture", "swe", "devops", "ai"]
