@@ -5,6 +5,37 @@ draft: false
 tags: ["culture", "swe", "devops", "ai"]
 ---
 
+2026 is coming to an end. It was an intense and ultimately successful year as an important product on which I had been working for several years has finally gone live with a pilot customer.
+
+The big and small victories have been celbrated and - as many colleagues and customers are already off into their end-of-year breaks this week - also the holiday receptions have already been held last week. The office is getting quieter by the day and I cannot ignore that I am falling into a somewhat melancholic mood.
+
+Of course, like everyone else, I am tired and need some rest after all the hard work of the last weeks and months, but there is more to it.
+
+Maybe for the first time in my life, I feel that I am getting old. I am 52 now. My parents are still alive; they are 82, and I wonder: How many more Christmas celebrations will we have together? On the other hand, my older son has just turned 18, will finish his apprenticeship in summer and has had his first appointment with the Swiss Army. My kid is an adult now. A generational change. But there is still more to it.
+
+AI has hit us full force this  year and I will probably never again do a project like the one I have just finished. I will no longer do my job the way I have done it in the past. "agile" and "scrum" have been "dead" for years 
+
+
+> Whose woods these are I think I know.   
+> His house is in the village though;   
+> He will not see me stopping here   
+> To watch his woods fill up with snow.   
+>   
+> My little horse must think it queer   
+> To stop without a farmhouse near   
+> Between the woods and frozen lake   
+> The darkest evening of the year.   
+>   
+> He gives his harness bells a shake   
+> To ask if there is some mistake.   
+> The only other sound's the sweep   
+> Of easy wind and downy flake.   
+>   
+> The woods are lovely, dark and deep,   
+> But I have promises to keep,   
+> And miles to go before I sleep,   
+> And miles to go before I sleep.   
+
 Last summer I came across an advertisement for a teaching assignment at a swiss university for a module called "Software Engineering Basics". I applied and was even invited to an interview, but eventually they chose another candidate with a track record in education. But even if not successful, the application process proved to be a valuable opportunity for learning and self-reflection. When I applied, I knew of course that I lacked the teaching background, but more importantly, I had to ask myself whether I had the necessary domain expertise.
 
 At that moment I had been a technical business analyst for six years, and before that I had been a team lead for six years, so my job title had not actually been "software engineer" for twelve years. Was I qualified to teach a class on software engineering? Or would the developers in my team just laugh at me?
