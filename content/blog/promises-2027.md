@@ -15,8 +15,7 @@ Maybe for the first time in my life, I feel that I am getting old. I am 52 now. 
 
 AI has hit us full force this  year and I will probably never again do a project like the one I have just finished. I will no longer do my job the way I have done it in the past. "agile" and "scrum" have been "dead" for years[^1]. But now it seems that even the devops movement is coming to an end. The Certificate of Advanced Studies in DevOps Leadership and Agile Methods track at the Lucerne University of Applied Sciences and Arts HSLU has been discontinued for lack of participants. The [DevOpsDays Zurich](https://www.devopsdays.ch/) will make their 10th edition in April the last. It looks like speakers and participants have moved on to AI conferences like the [Agentich Engineering Days](https://www.agenticdays.com/).
 
-And at this quiet moment where everythings seems to come to a halt or to an end, I am reminded of Robert Frost's famous poem 
-
+And at this quiet moment where everythings seems to come to a halt, I am reminded of [Robert Frost](https://en.wikipedia.org/wiki/Robert_Frost)'s famous poem "Stopping by Woods on a Snowy Evening":
 
 > Whose woods these are I think I know.   
 > His house is in the village though;   
@@ -36,7 +35,9 @@ And at this quiet moment where everythings seems to come to a halt or to an end,
 > The woods are lovely, dark and deep,   
 > But I have promises to keep,   
 > And miles to go before I sleep,   
-> And miles to go before I sleep.   
+> And miles to go before I sleep.
+
+I am not usually into poetry, but I find this particular poem very beautiful. 
 
 Last summer I came across an advertisement for a teaching assignment at a swiss university for a module called "Software Engineering Basics". I applied and was even invited to an interview, but eventually they chose another candidate with a track record in education. But even if not successful, the application process proved to be a valuable opportunity for learning and self-reflection. When I applied, I knew of course that I lacked the teaching background, but more importantly, I had to ask myself whether I had the necessary domain expertise.
 
