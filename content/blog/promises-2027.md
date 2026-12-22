@@ -1,6 +1,6 @@
 ---
 title: "Promises to keep in 2027"
-date: 2023-04-04
+date: 2026-12-22
 draft: false
 tags: ["culture", "swe", "devops", "ai"]
 ---
