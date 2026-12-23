@@ -13,7 +13,7 @@ Of course, like everyone else, I am tired and need some rest after the hard work
 
 AI has hit us full force this  year and I will probably never again do a project like the one I have just finished. I will no longer do my job the way I have done it in the past. "agile" and "scrum" have been "dead" for years[^1]. But now it seems that even the devops movement is coming to an end. The Certificate of Advanced Studies in DevOps Leadership and Agile Methods track at the [Lucerne University of Applied Sciences and Arts](https://www.hslu.ch/en/) has been discontinued for lack of participants. The [DevOpsDays Zurich](https://www.devopsdays.ch/) will make their 10th anniversary edition in April the last. It looks like speakers and participants are moving on to AI conferences like the [Agentic Engineering Days](https://www.agenticdays.com/).
 
-And at this slightly sad and quiet moment where everythings seems to come to a halt, I am reminded of [Robert Frost](https://en.wikipedia.org/wiki/Robert_Frost)'s famous poem ["Stopping by Woods on a Snowy Evening"](https://en.wikipedia.org/wiki/Stopping_by_Woods_on_a_Snowy_Evening):
+And at this slightly sad and quiet moment where everything seems to come to a halt, I am reminded of [Robert Frost](https://en.wikipedia.org/wiki/Robert_Frost)'s famous poem ["Stopping by Woods on a Snowy Evening"](https://en.wikipedia.org/wiki/Stopping_by_Woods_on_a_Snowy_Evening):
 
 > Whose woods these are I think I know.   
 > His house is in the village though;   
