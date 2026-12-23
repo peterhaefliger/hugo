@@ -2,7 +2,7 @@
 title: "Promises to keep - Happy 2027!"
 date: 2026-12-22
 draft: false
-tags: ["culture", "swe", "devops", "ai"]
+tags: ["culture", "literatur", "swe", "devops", "ai"]
 ---
 
 2026 is coming to an end. It was an intense and ultimately successful year. An important product on which I had been working for years has finally gone live with a pilot customer.
@@ -39,7 +39,7 @@ I am not usually into poetry, but I find this particular poem very beautiful. An
 
 The short poem tells the story of a ride over a snow-covered, icy, dark and muted landscape. The rider stops the horse and just enjoys the quiet solitude for a moment.
 
-There is a (controversial) "death wish" reading of this poem. It's "the darkest evening of the year" (winter solstice), the rider is tired and the scenery is so beautiful that he might just dream of leaving his everyday life behind and putting himself to rest in the snow forever. But then the "little horse ... gives his harness bells a shake" to bring him back into reality and remind him that he must keep moving because he has "promises to keep".
+There is a (controversial) "death wish" reading of this poem. It's "the darkest evening of the year" (winter solstice), the rider is tired and the scenery is so beautiful that he might just dream of leaving his everyday life behind and putting himself to rest in the snow forever. Sleep as a metaphor of death. But then the "little horse ... gives his harness bells a shake" to bring him back into reality and remind him that he must keep moving because he has "promises to keep".
 
 And the same goes for me. The sadness is mixed with excitement. While some things are coming to an end, others are just starting out. So after a few days of rest, I will get up and moving again. As in the times of the [Agile Manifesto](https://agilemanifesto.org/), we are once again "uncovering better ways of developing software" every day, this time with the use of AI. I have taken courses in neural networks back in my university days when this was considered a pure plaything, impossible to put to practical use at scale because we lacked the necessary computing power which has only become available in recent years. Software Development and devops are not dead, and now that AI is finally delivering on its promise, I am excited to discover how to use it to push them to the next level.
 
