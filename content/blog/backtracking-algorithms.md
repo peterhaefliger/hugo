@@ -1,5 +1,5 @@
 ---
-title: "Backtracking algorithms: experiment, inspect and adapt"
+title: "Backtracking algorithms - experiment, inspect and adapt"
 date: 2024-02-29
 draft: false
 tags: ["programming", "swe"]
