@@ -1,5 +1,5 @@
 ---
-title: "Software Development as a multidisciplinary endeavor"
+title: "Software Development - a multidisciplinary endeavor"
 date: 2023-04-04
 draft: false
 tags: ["swe", "culture"]
