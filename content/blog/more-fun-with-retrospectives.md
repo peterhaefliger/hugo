@@ -1,5 +1,5 @@
 ---
-title: "More Fun with Retrospectives: Check your rearview mirror!"
+title: "More Fun with Retrospectives - Check your rearview mirror!"
 date: 2023-12-15
 draft: false
 tags: ["agilepractices"]
