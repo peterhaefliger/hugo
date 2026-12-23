@@ -2,7 +2,7 @@
 title: "Promises to keep - Happy 2027!"
 date: 2026-12-22
 draft: false
-tags: ["culture", "literatur", "swe", "devops", "ai"]
+tags: ["culture", "literature", "swe", "devops", "ai"]
 ---
 
 2026 is coming to an end. It was an intense and ultimately successful year. An important product on which I had been working for years has finally gone live with a pilot customer.
