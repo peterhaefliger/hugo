@@ -1,6 +1,6 @@
 ---
 title: "Promises to keep - Happy 2027!"
-date: 2026-12-2
+date: 2026-12-23
 draft: false
 tags: ["culture", "literature", "swe", "devops", "ai"]
 ---
